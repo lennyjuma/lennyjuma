@@ -1,66 +1,57 @@
 <h1 align="center">Hi, I'm Lenny 👋</h1>
 <p align="center">
-  Software Engineer | Backend | Spring Boot | Integration Systems
+  Backend Software Engineer | Java & Spring Boot | Python | Integration Systems
+</p>
+<p align="center">
+  <b>Open to remote backend roles</b>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I’m a backend-focused software engineer building reliable, maintainable, and scalable systems.
+I'm a backend software engineer who builds APIs, event-driven services and enterprise integrations, mainly with Java and Spring Boot, and with Python and FastAPI.
 
-My core work revolves around Java and Spring Boot applications, API design, and enterprise integrations.
+I also work on how those services ship and run: containers, CI/CD pipelines and GitOps deployments on Kubernetes.
 
-I care about clean architecture, solid engineering practices, and production-ready systems.
+I care about clean architecture, good tests and systems that are easy to maintain in production.
 
 ---
 
 ## 🛠 Tech Stack
 
-### 💻 Languages
-- Java
-- Python
-- Bash
+| Area | Tools |
+|---|---|
+| **Languages** | Java, Python, Bash |
+| **Backend** | Spring Boot, Spring Security (JWT), Spring Data JPA, FastAPI, REST APIs, OpenAPI |
+| **Messaging & Integration** | Apache Kafka, MuleSoft, API-led connectivity, batch processing |
+| **Data & Storage** | MySQL, MinIO |
+| **DevOps** | Docker, Kubernetes, Argo CD, GitLab CI/CD, Nginx, Linux |
+| **Testing** | pytest |
+| **Frontend** | Tailwind CSS |
 
-### 🚀 Backend
-- Spring Boot
-- REST API Design
-- Authentication & Authorization
-- Microservices Architecture
+---
 
-### 🔗 Integration
-- MuleSoft
-- API-led Connectivity
-- Batch & Message Processing
+## 🎯 Focus Areas
 
-### 🎨 Frontend
-- Tailwind CSS
-
-### ⚙ DevOps
-- Docker
-- GitLab CI/CD
-- Linux
+- Backend architecture and scalable APIs
+- Event-driven and enterprise integration
+- CI/CD, GitOps and automation
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lennyjuma&show_icons=true&include_all_commits=true&count_private=true" />
+  <img height="165" alt="Lenny's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=lennyjuma&show_icons=true&include_all_commits=true&count_private=true" />
 </p>
-
----
-
-## 🎯 Focus Areas
-
-- Backend Architecture
-- Enterprise Integration
-- Scalable APIs
-- CI/CD & Automation
-- Clean Code & Maintainability
 
 ---
 
 ## 📫 Connect
 
-Open an issue, start a discussion, or collaborate on a project.
+- GitHub: [@lennyjuma](https://github.com/lennyjuma)
+<!-- Add your details, then move these lines out of the comment:
+- LinkedIn: [Your name](https://www.linkedin.com/in/your-handle)
+- Email: you@example.com
+-->
